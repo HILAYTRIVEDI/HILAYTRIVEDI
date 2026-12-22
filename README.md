@@ -8,6 +8,7 @@
 
 <br/>
 
+<a href="https://hilaytrivedi.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-hilaytrivedi.github.io-FF9784?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="https://theworldtechs.com/"><img src="https://img.shields.io/badge/Blog-The_World_Techs-FF4B4B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/hilay-trivedi-493b121b1/"><img src="https://img.shields.io/badge/LinkedIn-Hilay_Trivedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:hilaytrivedi1224@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -27,10 +28,10 @@
 
 ```yaml
 name: Hilay Trivedi
-role: Senior Software Engineer @ rtCamp (WordPress VIP Gold Agency)
+role: Senior Software Engineer and Technical AI Lead @ rtCamp (WordPress VIP Gold Agency)
 based: Ahmedabad, India
 focus:
-  - Governed multi-agent systems
+  - Permissions, approvals and audit for AI agents
   - Agent orchestration and execution
   - RAG and GraphRAG architectures
   - Persistent AI memory
@@ -38,11 +39,10 @@ focus:
 mission: Move AI systems from impressive demos to trusted execution.
 ```
 
-I build multi-agent AI systems and ship them to production. My trajectory started
-pre-LLM (face recognition, ML internships) and has since moved into solo-built SaaS
-products using LangGraph, RAG pipelines, and the Claude and Gemini APIs — alongside
-owning full engineering lifecycles for fintech, university and large-scale media
-platforms at rtCamp.
+I build AI systems and the controls that let teams trust them. At rtCamp I lead one of
+two AI initiative teams: I built most of Razu, an engineering knowledge base used by 36
+senior engineers, and led a shared-memory plugin for coding agents used by 80+ engineers.
+Outside work I build open-source tools like Notchbee.
 
 ---
 
@@ -52,57 +52,52 @@ platforms at rtCamp.
 <tr>
 <td width="50%" valign="top">
 
-### Tower of Agents
-A three-layer governed multi-agent architecture.
+### Notchbee
+Free, open-source macOS app that runs Claude, Codex and Cursor agents from the
+MacBook notch. Approve commands, answer questions and follow terminal sessions
+without switching apps. 5 releases in the first 3 weeks, no telemetry.
 
-```text
-Neo4j / GraphRAG foundation
-        ↓
-LangGraph governance
-(registry · HITL gates · audit trail)
-        ↓
-MCP execution layer (SDK)
-```
+`Swift` · `SwiftUI` · `MCP`
 
-<a href="https://github.com/HILAYTRIVEDI/TOWEROFAGENTS"><img src="https://img.shields.io/badge/Repository-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/></a>
-<a href="https://towerofagents.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/HILAYTRIVEDI/notchbee"><img alt="Repository" src="https://img.shields.io/badge/Repository-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/></a>
+<a href="https://notchbee.vercel.app"><img alt="Website" src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### Advoksha
-Multi-agent legal intelligence system.
+### AbilityHub (in development)
+WordPress control panel for AI agents: permission tiers, human approvals, an audit
+log and a kill switch, with MCP access over OAuth 2.1. The plugin is private for now;
+its skill pack registry is public.
 
-```text
-Supervisor
-   → Researcher
-      → Linguistic Hub
-         → Drafter
-```
+`WordPress` · `PHP` · `React` · `MCP`
 
-LangGraph orchestration across specialised
-legal-reasoning agents.
+<a href="https://github.com/HILAYTRIVEDI/ability-hub-registry"><img alt="Registry" src="https://img.shields.io/badge/Registry-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### CreatorNexus AI
-Causal knowledge-graph research SaaS,
-live in production with Stripe billing.
+### Tower of Agents
+Governed multi-agent platform: a Neo4j and GraphRAG foundation, LangGraph governance
+(registry, human approval gates, audit trail) and an MCP execution layer.
 
-`Next.js` · `Python` · `Knowledge Graphs` · `Stripe`
+`Neo4j` · `LangGraph` · `MCP`
+
+<a href="https://github.com/HILAYTRIVEDI/TOWEROFAGENTS"><img alt="Repository" src="https://img.shields.io/badge/Repository-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/></a>
+<a href="https://towerofagents.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### HilayOS
-Local-first personal intelligence OS with
-three-tier token optimisation and durable
-cross-agent memory.
+### Agent harness from scratch
+A coding agent built in Python in six steps, one branch per step, with no agent
+framework: agent loop, tools, streaming, permissions, memory and context compaction.
 
-`Markdown-native` · `Model-independent`
+`Python` · `Claude`
+
+<a href="https://github.com/HILAYTRIVEDI/harness-demo"><img alt="Repository" src="https://img.shields.io/badge/Repository-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/></a>
 
 </td>
 </tr>
@@ -112,6 +107,10 @@ cross-agent memory.
 <summary><b>More projects</b></summary>
 <br/>
 
+- **[Advoksha](https://github.com/HILAYTRIVEDI/advoksha)**: multi-agent legal research, piloted free with 22 practicing lawyers (archived).
+- **[LessonBuild](https://github.com/HILAYTRIVEDI/LessonBuild)**: human-in-the-loop agent that turns a PDF into an approved lesson plan, MCQs and a report.
+- **[Thirty Days](https://hilaytrivedi.github.io/thirty-days/)**: unofficial 3D browser game about NVIDIA's history, built with Claude and three.js.
+- **[CreatorNexus AI](https://github.com/HILAYTRIVEDI/CreatorNexus-AI)**: research workspace that maps information as a knowledge graph.
 - **Blog-to-Shots** — blog-to-video pipeline using Remotion + Gemini.
 - **LLM Indexing Plugins** — WordPress plugins exposing content to LLM retrieval.
 - Earlier **face-recognition** project from the pre-LLM ML phase.
@@ -125,9 +124,10 @@ cross-agent memory.
 <div align="center">
 
 <img src="https://img.shields.io/badge/WordPress_Core-Contributor-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-<img src="https://img.shields.io/badge/Core_SVN-8_patches_accepted-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Meta_SVN-2_changesets-FF4B4B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gutenberg-Contributor-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/WordPress_Core-9_credited_commits-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Meta-5_credited_commits-FF4B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WordPress_AI_plugin-3_merged_PRs-D97757?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gutenberg-4_merged_PRs-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white"/>
 
 </div>
 
@@ -138,8 +138,12 @@ cross-agent memory.
 Accessibility fixes, editor improvements, and contributions across WordPress Core,
 Gutenberg and WordPress Meta. Proposed a **Unified AI Management Layer for WordPress
 Core** — a platform-level approach for connecting AI providers, permissions, context
-and UX consistently across WordPress. Spoke on Core AI UX at **WordCamp Asia 2026**
-(Mumbai) and demoed at **WordCamp Ahmedabad 2025**.
+and UX consistently across WordPress. Credited on 8 WordPress releases between 5.9 and
+7.1. Demoed at **WordCamp Ahmedabad 2025**.
+
+In the official WordPress AI plugin, merged AI usage by plugin, theme or core
+([#1418](https://github.com/WordPress/ai/pull/1418)) and monthly token-limit warnings
+([#1419](https://github.com/WordPress/ai/pull/1419)).
 
 </details>
 
@@ -196,9 +200,6 @@ and UX consistently across WordPress. Spoke on Core AI UX at **WordCamp Asia 202
 
 <img width="72%" src="https://streak-stats.demolab.com?user=HILAYTRIVEDI&theme=transparent&hide_border=true&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=HILAYTRIVEDI&bg_color=050816&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Engineering%20Activity"/>
 
 </div>
 
@@ -208,17 +209,12 @@ and UX consistently across WordPress. Spoke on Core AI UX at **WordCamp Asia 202
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/WordCamp_Asia_2026-Speaker-D54E21?style=for-the-badge&logo=wordpress&logoColor=white"/>
 <img src="https://img.shields.io/badge/WordCamp_Ahmedabad_2025-Demo-3858E9?style=for-the-badge&logo=wordpress&logoColor=white"/>
 <img src="https://img.shields.io/badge/WordPress_Core-Contributor-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
 <br/>
 <img src="https://img.shields.io/badge/B.Tech_CGPA-9.6%2F10-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IIIT_Bangalore-ML_%26_AI_Diploma-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Core_SVN-8_patches-FF4B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IIIT_Bangalore-ML_%26_AI_Diploma_(in_progress)-7C3AED?style=for-the-badge"/>
 
-<br/><br/>
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=HILAYTRIVEDI&theme=algolia&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7"/>
 
 </div>
 
