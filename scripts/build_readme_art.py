@@ -46,7 +46,7 @@ CARDS = [
     ("advoksha", "Project, archived", "Advoksha: multi-agent legal research", "22", "practicing lawyers in the free pilot",
      "Supervisor, Researcher, Linguistic and Drafter agents, with research grounded in Indian case law.",
      "Next.js, FastAPI, LangGraph, Gemini, Redis", LEMON, SKY),
-    ("lessonbuild", "Project", "LessonBuild: human-in-the-loop learning agent", "PDF→", "approved lesson plan, MCQs and report",
+    ("lessonbuild", "Project", "LessonBuild: human-in-the-loop agent", "PDF", "to approved lesson plan, MCQs and report",
      "Turns a PDF into an approved lesson plan, objective-scoped MCQs and a personalized report.",
      "TypeScript, LangGraph.js, CopilotKit", SKY, CORAL),
     ("studio", "Behind the scenes", "Studio harness", "", "",
