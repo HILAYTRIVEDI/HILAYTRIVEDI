@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-stack.svg",
+  "backgroundColor": "#032b2d",
+  "foregroundColor": "#f4f6ee",
+  "strongColor": "#f7df3e",
+  "weakColor": "#a9d3cc",
+  "radarColor": "#ff5b3a",
+  "growingAnimation": true,
+  "contribColors": ["#0b5a57", "#2f9c94", "#8fd8ff", "#f7df3e", "#ff5b3a"]
+}
