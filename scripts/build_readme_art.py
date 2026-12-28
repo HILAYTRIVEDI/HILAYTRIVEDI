@@ -29,6 +29,45 @@ INK, DEEP, PANEL, MUTED, RULE, SOFT = "#05282a", "#032b2d", "#07403f", "#a9d3cc"
 DARK = "#0d2f31"
 
 # ---------- content ----------
+# name, kicker, title, number, number label, summary, stack, two layer colours. Leave the number empty for a shorter card.
+CARDS = [
+    ("abilityhub", "rtCamp, in development", "AbilityHub: control panel for AI agents", "4", "permission tiers, with every ability off by default",
+     "A WordPress plugin where site owners decide what agents may do, approve risky actions and see every run in one log.",
+     "WordPress, PHP, React, MCP, OAuth 2.1", CORAL, SKY),
+    ("tower", "Project", "Tower of Agents: governed multi-agent platform", "3", "layers: graph, governance, execution",
+     "GraphRAG on Neo4j, LangGraph governance with human approval gates and an audit trail, and an MCP execution layer.",
+     "Neo4j, GraphRAG, LangGraph, MCP, Next.js", LEMON, CORAL),
+    ("harness", "Code, Oct 2026", "Agent harness from scratch", "6", "steps, one branch each, no agent framework",
+     "A coding agent in Python: agent loop, tools, streaming, permissions, memory and context compaction.",
+     "Python, Claude", SKY, LEMON),
+    ("amc", "rtCamp, 2025 to 2026", "AMC Copilot: automated maintenance contracts", "~100", "PRs, top contributor",
+     "Led a WordPress plugin that runs scheduled checks, matches CVEs, sends Slack alerts and writes reports.",
+     "WordPress, PHP, CVE feeds, Slack", CORAL, LEMON),
+    ("advoksha", "Project, archived", "Advoksha: multi-agent legal research", "22", "practicing lawyers in the free pilot",
+     "Supervisor, Researcher, Linguistic and Drafter agents, with research grounded in Indian case law.",
+     "Next.js, FastAPI, LangGraph, Gemini, Redis", LEMON, SKY),
+    ("lessonbuild", "Project", "LessonBuild: human-in-the-loop learning agent", "PDF→", "approved lesson plan, MCQs and report",
+     "Turns a PDF into an approved lesson plan, objective-scoped MCQs and a personalized report.",
+     "TypeScript, LangGraph.js, CopilotKit", SKY, CORAL),
+    ("studio", "Behind the scenes", "Studio harness", "", "",
+     "My own Claude Code pipeline for my AI channel, from research and script to motion graphics and final render.",
+     "Claude Code", CORAL, SKY),
+    ("thirty-days", "Game, Nov 2026", "Thirty Days", "", "",
+     "An unofficial 3D browser game about NVIDIA’s history. Plays on desktop and phone.",
+     "Claude, three.js", LEMON, CORAL),
+    ("creatornexus", "Project", "CreatorNexus AI", "", "",
+     "A research workspace for creators and analysts that maps information as a knowledge graph.",
+     "TypeScript, Python", SKY, LEMON),
+    ("blog-to-shots", "Project", "Blog-to-Shots", "", "",
+     "Turns a blog post into a short vertical video, with an AI script and matching stock footage.",
+     "Next.js, Remotion, Gemini, Pexels", CORAL, LEMON),
+    ("llm-indexing", "WordPress plugins", "LLM indexing plugins", "", "",
+     "WordPress plugins that expose site content to LLM retrieval, including an llms.txt manager.",
+     "WordPress, PHP", LEMON, SKY),
+    ("face", "Early project", "Face recognition", "", "",
+     "A smart attendance system that recognizes faces on camera, built before the LLM era.",
+     "Python, OpenCV", SKY, CORAL),
+]
 FACTS = [
     ("facts-1", [("8", "WordPress releases credited, 5.9 to 7.1"), ("18+", "credited Core, Meta and Gutenberg contributions")], CORAL, SKY),
     ("facts-2", [("3", "PRs merged in the official WordPress AI plugin"), ("7", "WordPress.org badges, including AI")], LEMON, CORAL),
@@ -253,6 +292,36 @@ def notchbee():
     s.save("notchbee")
 
 
+def cards():
+    # Cards with a number share one layout, and cards without share another, so rows line up.
+    for group in ([c for c in CARDS if c[3]], [c for c in CARDS if not c[3]]):
+        card_group(group)
+
+
+def card_group(group):
+    w, pad = 398, 24
+    inner = w - pad * 2
+    t_lines = max(len(wrap(c[2], "bold", 25, inner)) for c in group)
+    s_lines = max(len(wrap(c[5], "body", 16.5, inner)) for c in group)
+    y_num = 62 + t_lines * 28 + 46
+    y_sum = y_num + 42 if group[0][3] else 72 + t_lines * 28 + 8
+    h = y_sum + s_lines * 24 + 34
+    for name, kick, title, num, label, summary, stack, a, b in group:
+        s = Svg(w + 14, h + 14, title)
+        slab(s, w, h, a, b)
+        s.text(pad, 38, kick, "semi", 15, SOFT)
+        s.para(pad, 72, title, "bold", 25, PORCELAIN, inner, 28)
+        if num:
+            s.text(pad, y_num, num, "mono", 48, LEMON)
+            lx = pad + width(num, "mono", 48) + 16
+            lines = wrap(label, "body", 16.5, w - pad - lx)
+            s.para(lx, y_num - (12 if len(lines) > 1 else 2) - 20 * max(0, len(lines) - 2), label, "body", 16.5, PORCELAIN, w - pad - lx, 20)
+        s.para(pad, y_sum, summary, "body", 16.5, PORCELAIN, inner, 24)
+        assert width(stack, "semi", 14.5) <= inner, stack
+        s.text(pad, h - 22, stack, "semi", 14.5, SOFT)
+        s.save(f"card-{name}")
+
+
 def facts():
     w, h, pad = 398, 176, 24
     for name, pair, a, b in FACTS:
@@ -304,6 +373,6 @@ def contact():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for piece in (hero, notchbee, facts, headings, buttons, contact):
+    for piece in (hero, notchbee, cards, facts, headings, buttons, contact):
         piece()
     print(f"Built {len(list(OUT.glob('*.svg')))} files in {OUT}")
