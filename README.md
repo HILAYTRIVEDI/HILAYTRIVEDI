@@ -33,18 +33,24 @@ I’m a Technical AI Lead and Senior Software Engineer at rtCamp, a WordPress VI
 </picture>
 </h3>
 
-- **[AbilityHub](https://github.com/HILAYTRIVEDI/ability-hub-registry)** (in development): WordPress control panel for AI agents, with permission tiers, human approvals, an audit log and a kill switch. The plugin is private for now; its skill pack registry is public.
-- **[Tower of Agents](https://github.com/HILAYTRIVEDI/TOWEROFAGENTS)**: governed multi-agent platform built on Neo4j, GraphRAG, LangGraph and MCP. [Live demo](https://towerofagents.vercel.app/).
-- **[Agent harness from scratch](https://github.com/HILAYTRIVEDI/harness-demo)**: a coding agent built in Python in six steps, with no agent framework.
-- **AMC Copilot**: WordPress plugin that automates rtCamp’s maintenance contracts with scheduled checks, CVE matching, Slack alerts and reports. I led it and was top contributor (~100 PRs).
-- **[Advoksha](https://github.com/HILAYTRIVEDI/advoksha)**: multi-agent legal research, piloted free with 22 practicing lawyers (archived).
-- **[LessonBuild](https://github.com/HILAYTRIVEDI/LessonBuild)**: human-in-the-loop agent that turns a PDF into an approved lesson plan, MCQs and a report.
-- **Studio harness**: my own Claude Code pipeline that takes a video from research and script to motion graphics and final render.
-- **[Thirty Days](https://hilaytrivedi.github.io/thirty-days/)**: unofficial 3D browser game about NVIDIA’s history, built with Claude and three.js.
-- **[CreatorNexus AI](https://github.com/HILAYTRIVEDI/CreatorNexus-AI)**: research workspace that maps information as a knowledge graph.
-- **Blog-to-Shots**: blog-to-video pipeline using Remotion and Gemini.
-- **LLM indexing plugins**: WordPress plugins that expose content to LLM retrieval.
-- **Face recognition**: an earlier project from before the LLM era.
+<div align="center">
+
+<a href="https://github.com/HILAYTRIVEDI/ability-hub-registry"><img src="./assets/readme/card-abilityhub.svg" width="412" alt="AbilityHub: control panel for AI agents. 4 permission tiers, with every ability off by default. A WordPress plugin where site owners decide what agents may do, approve risky actions and see every run in one log."></a>
+<a href="https://github.com/HILAYTRIVEDI/TOWEROFAGENTS"><img src="./assets/readme/card-tower.svg" width="412" alt="Tower of Agents: governed multi-agent platform. 3 layers: graph, governance, execution. GraphRAG on Neo4j, LangGraph governance with human approval gates and an audit trail, and an MCP execution layer."></a>
+<a href="https://github.com/HILAYTRIVEDI/harness-demo"><img src="./assets/readme/card-harness.svg" width="412" alt="Agent harness from scratch. 6 steps, one branch each, no agent framework. A coding agent in Python: agent loop, tools, streaming, permissions, memory and context compaction."></a>
+<a href="https://hilaytrivedi.github.io/#work"><img src="./assets/readme/card-amc.svg" width="412" alt="AMC Copilot: automated maintenance contracts. ~100 PRs, top contributor. Led a WordPress plugin that runs scheduled checks, matches CVEs, sends Slack alerts and writes reports."></a>
+<a href="https://github.com/HILAYTRIVEDI/advoksha"><img src="./assets/readme/card-advoksha.svg" width="412" alt="Advoksha: multi-agent legal research. 22 practicing lawyers in the free pilot. Supervisor, Researcher, Linguistic and Drafter agents, with research grounded in Indian case law."></a>
+<a href="https://github.com/HILAYTRIVEDI/LessonBuild"><img src="./assets/readme/card-lessonbuild.svg" width="412" alt="LessonBuild: human-in-the-loop agent. From PDF to approved lesson plan, MCQs and report. Turns a PDF into an approved lesson plan, objective-scoped MCQs and a personalized report."></a>
+<a href="https://hilaytrivedi.github.io/#teaching"><img src="./assets/readme/card-studio.svg" width="412" alt="Studio harness. My own Claude Code pipeline for my AI channel, from research and script to motion graphics and final render."></a>
+<a href="https://hilaytrivedi.github.io/thirty-days/"><img src="./assets/readme/card-thirty-days.svg" width="412" alt="Thirty Days. An unofficial 3D browser game about NVIDIA’s history. Plays on desktop and phone."></a>
+<a href="https://github.com/HILAYTRIVEDI/CreatorNexus-AI"><img src="./assets/readme/card-creatornexus.svg" width="412" alt="CreatorNexus AI. A research workspace for creators and analysts that maps information as a knowledge graph."></a>
+<a href="https://github.com/HILAYTRIVEDI/blog-to-shots"><img src="./assets/readme/card-blog-to-shots.svg" width="412" alt="Blog-to-Shots. Turns a blog post into a short vertical video, with an AI script and matching stock footage."></a>
+<a href="https://github.com/HILAYTRIVEDI/llm-indexing-plugins"><img src="./assets/readme/card-llm-indexing.svg" width="412" alt="LLM indexing plugins. WordPress plugins that expose site content to LLM retrieval, including an llms.txt manager."></a>
+<a href="https://github.com/HILAYTRIVEDI/Smart_Attendance_System"><img src="./assets/readme/card-face.svg" width="412" alt="Face recognition. A smart attendance system that recognizes faces on camera, built before the LLM era."></a>
+
+</div>
+
+Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub’s plugin is private for now; its card links to the public skill pack registry.
 
 <br>
 
