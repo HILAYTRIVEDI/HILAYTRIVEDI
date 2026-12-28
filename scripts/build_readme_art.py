@@ -56,7 +56,7 @@ FACTS = [
 HEADINGS = {"work": "Selected work", "opensource": "Open source", "writing": "Writing",
             "skills": "Skills", "activity": "Activity", "about": "About"}
 BUTTONS = [("portfolio", "See my portfolio", CORAL, INK), ("resume", "Résumé", PORCELAIN, INK), ("linkedin", "LinkedIn", PETROL, PORCELAIN),
-           ("wordpress", "WordPress.org", PETROL, PORCELAIN), ("youtube", "YouTube", PETROL, PORCELAIN), ("blog", "The World Techs", PETROL, PORCELAIN)]
+           ("wordpress", "WordPress.org", PETROL, PORCELAIN), ("youtube", "YouTube", PETROL, PORCELAIN), ("x", "X", PETROL, PORCELAIN), ("blog", "Blog", PETROL, PORCELAIN)]
 
 
 # ---------- text as outlines ----------

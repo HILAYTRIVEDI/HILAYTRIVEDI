@@ -4,14 +4,15 @@
 
 <a href="https://hilaytrivedi.github.io/"><img src="./assets/readme/btn-portfolio.svg" height="40" alt="See my portfolio"></a>
 <a href="https://hilaytrivedi.github.io/uploads/Hilay_Trivedi_Resume.pdf"><img src="./assets/readme/btn-resume.svg" height="40" alt="Résumé"></a>
-<a href="https://www.linkedin.com/in/hilay-trivedi-493b121b1/"><img src="./assets/readme/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://linkedin.com/in/hilay-trivedi"><img src="./assets/readme/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 <a href="https://profiles.wordpress.org/hilayt24"><img src="./assets/readme/btn-wordpress.svg" height="40" alt="WordPress.org"></a>
 <a href="https://www.youtube.com/@HilayTrivedi"><img src="./assets/readme/btn-youtube.svg" height="40" alt="YouTube"></a>
-<a href="https://theworldtechs.com/"><img src="./assets/readme/btn-blog.svg" height="40" alt="The World Techs blog"></a>
+<a href="https://x.com/TrivediHilay"><img src="./assets/readme/btn-x.svg" height="40" alt="X"></a>
+<a href="https://hilaytrivedi.github.io/blog/"><img src="./assets/readme/btn-blog.svg" height="40" alt="Blog"></a>
 
 </div>
 
-I’m a Technical AI Lead and Senior Software Engineer at rtCamp, a WordPress VIP Gold agency, where I lead one of two AI initiative teams and report to the CTO. I build AI systems from scratch, along with the permissions, approvals and review steps that let teams trust them.
+I’m a Technical AI Lead and Senior Software Engineer at rtCamp, a WordPress VIP Gold agency, where I lead the internal AI initiative and report to the CTO. I started in full-stack WordPress engineering and moved into AI systems: knowledge retrieval, memory for coding agents, and the permissions, approvals and review steps that let teams trust AI agents.
 
 <br>
 
@@ -49,13 +50,11 @@ Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub
 <summary><b>More projects</b></summary>
 <br>
 
+- **AMC Copilot**: WordPress plugin that automates rtCamp’s maintenance contracts with scheduled checks, CVE matching, Slack alerts and reports. I led it and was top contributor (~100 PRs).
 - **[Advoksha](https://github.com/HILAYTRIVEDI/advoksha)**: multi-agent legal research, piloted free with 22 practicing lawyers (archived).
 - **[LessonBuild](https://github.com/HILAYTRIVEDI/LessonBuild)**: human-in-the-loop agent that turns a PDF into an approved lesson plan, MCQs and a report.
+- **Studio harness**: my own Claude Code pipeline that takes a video from research and script to motion graphics and final render.
 - **[Thirty Days](https://hilaytrivedi.github.io/thirty-days/)**: unofficial 3D browser game about NVIDIA’s history, built with Claude and three.js.
-- **[CreatorNexus AI](https://github.com/HILAYTRIVEDI/CreatorNexus-AI)**: research workspace that maps information as a knowledge graph.
-- **Blog-to-Shots**: blog-to-video pipeline using Remotion and Gemini.
-- **LLM indexing plugins**: WordPress plugins that expose content to LLM retrieval.
-- **Face recognition**: an earlier project from before the LLM era.
 
 </details>
 
@@ -78,6 +77,7 @@ Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub
 - **WordPress Core**: credit on 9 Core commits, and part of the initial Core AI team. I proposed the Unified AI Management Layer, a shared way for plugins and themes to connect to AI providers.
 - **WordPress AI plugin**: merged AI usage by plugin, theme or core ([#1418](https://github.com/WordPress/ai/pull/1418)), monthly token-limit warnings ([#1419](https://github.com/WordPress/ai/pull/1419)) and category filters for abilities ([#355](https://github.com/WordPress/ai/pull/355)).
 - **Gutenberg and Meta**: 4 merged Gutenberg PRs and credit on 5 Meta commits.
+- **Plugin author**: Revision Buster (WP-CLI and admin UI).
 - **Speaking**: demo at WordCamp Ahmedabad 2025.
 
 <br>
@@ -106,13 +106,13 @@ Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub
 
 | Area | What I work with |
 |:--|:--|
-| **AI systems** | LangGraph, LangChain, multi-agent orchestration, RAG and GraphRAG, hybrid retrieval, Weaviate, Neo4j, MCP servers and clients |
-| **Evals and observability** | Langfuse, LiteLLM, OpenTelemetry, retrieval and answer eval suites gated in CI |
-| **Agentic development** | Claude Code skills, hooks and plugins, Codex, agent permissions, approval flows, audit logging |
+| **AI and ML** | LLM integration (Claude, Gemini, OpenAI), LangGraph, human-in-the-loop interrupts, RAG and GraphRAG, hybrid retrieval, Weaviate, pgvector, Neo4j, eval design, MCP servers and clients |
+| **LLM observability and evals** | Langfuse, LiteLLM, OpenTelemetry, recall@k, retrieval and answer eval suites gated in CI, cost and usage tracking |
+| **Agentic development** | Claude Code skills, hooks and plugins, agent permissions and approval flows, audit logging, spec-driven planning, Codex, Copilot |
 | **Languages** | Python, TypeScript, Swift, PHP 8+, JavaScript, SQL |
-| **Backend** | FastAPI, NestJS, PostgreSQL, MySQL, Redis, GraphQL, Docker, GitHub Actions, Vercel, Supabase |
-| **Frontend and apps** | React, Next.js, Tailwind CSS, SwiftUI, Three.js, D3.js, Playwright |
-| **WordPress VIP** | Plugin architecture, multisite, headless, Gutenberg and FSE, ACF Pro, WooCommerce |
+| **Backend and infra** | FastAPI, NestJS, PostgreSQL, Neo4j, MySQL, Redis, REST, GraphQL, WebSockets, Docker, GitHub Actions, Vercel, Supabase |
+| **Frontend and apps** | React, Next.js, CopilotKit, Tailwind CSS, Playwright, SwiftUI, D3.js, Three.js |
+| **WordPress VIP** | Custom plugin architecture, multisite, headless (WPGraphQL and Next.js), Gutenberg and FSE, ACF Pro, WooCommerce |
 
 <br>
 
@@ -140,8 +140,9 @@ Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub
 </picture>
 </h3>
 
-- **Studying**: Executive Diploma in Machine Learning and AI, IIIT Bangalore (in progress).
-- **Degree**: B.Tech in Computer Engineering, CGPA 9.6/10.
+- **Executive Diploma in Machine Learning and AI**, IIIT Bangalore, Aug 2025 to Dec 2026.
+- **Diploma in Management**, Ahmedabad Management Association, 2022 to 2023.
+- **B.Tech in Computer Engineering**, L.J. Institute of Engineering and Technology, 2017 to 2021. CGPA 9.6/10.
 - **Away from work**: guitar, music and writing about engineering.
 
 <br>
