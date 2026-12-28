@@ -28,35 +28,23 @@ I’m a Technical AI Lead and Senior Software Engineer at rtCamp, a WordPress VI
 
 <h3>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/readme/h-work-dark.svg">
-<img src="./assets/readme/h-work-light.svg" height="48" alt="Selected work">
+<source media="(prefers-color-scheme: dark)" srcset="./assets/readme/h-projects-dark.svg">
+<img src="./assets/readme/h-projects-light.svg" height="48" alt="Projects">
 </picture>
 </h3>
 
-<div align="center">
-
-<a href="https://hilaytrivedi.github.io/#work"><img src="./assets/readme/card-razu.svg" width="412" alt="Razu, rtCamp’s engineering knowledge base. 83.2% recall@10 at launch, about 300 queries a day. Hybrid search over 5,675 documents, used by 36 senior engineers."></a>
-<a href="https://github.com/HILAYTRIVEDI/ability-hub-registry"><img src="./assets/readme/card-abilityhub.svg" width="412" alt="AbilityHub, a WordPress control panel for AI agents, in development. 4 permission tiers, with every ability off by default."></a>
-<a href="https://hilaytrivedi.github.io/#work"><img src="./assets/readme/card-memory.svg" width="412" alt="Persistent AI memory layer. 32% less token usage per task. A Claude Code plugin that gives coding agents shared memory, used by 80+ engineers."></a>
-<a href="https://hilaytrivedi.github.io/#work"><img src="./assets/readme/card-pipeline.svg" width="412" alt="WordPress pipeline from issue to reviewed PR. 7 Claude Code skills and 5 agent roles. Only leads can merge."></a>
-<a href="https://github.com/HILAYTRIVEDI/TOWEROFAGENTS"><img src="./assets/readme/card-tower.svg" width="412" alt="Tower of Agents, a governed multi-agent platform. 3 layers: graph, governance and execution."></a>
-<a href="https://github.com/HILAYTRIVEDI/harness-demo"><img src="./assets/readme/card-harness.svg" width="412" alt="Agent harness from scratch, a coding agent in Python. 6 steps, one branch each, no agent framework."></a>
-
-</div>
-
-Tower of Agents has a [live demo](https://towerofagents.vercel.app/). AbilityHub’s plugin is private for now, and its [skill pack registry](https://github.com/HILAYTRIVEDI/ability-hub-registry) is public.
-
-<details>
-<summary><b>More projects</b></summary>
-<br>
-
+- **[AbilityHub](https://github.com/HILAYTRIVEDI/ability-hub-registry)** (in development): WordPress control panel for AI agents, with permission tiers, human approvals, an audit log and a kill switch. The plugin is private for now; its skill pack registry is public.
+- **[Tower of Agents](https://github.com/HILAYTRIVEDI/TOWEROFAGENTS)**: governed multi-agent platform built on Neo4j, GraphRAG, LangGraph and MCP. [Live demo](https://towerofagents.vercel.app/).
+- **[Agent harness from scratch](https://github.com/HILAYTRIVEDI/harness-demo)**: a coding agent built in Python in six steps, with no agent framework.
 - **AMC Copilot**: WordPress plugin that automates rtCamp’s maintenance contracts with scheduled checks, CVE matching, Slack alerts and reports. I led it and was top contributor (~100 PRs).
 - **[Advoksha](https://github.com/HILAYTRIVEDI/advoksha)**: multi-agent legal research, piloted free with 22 practicing lawyers (archived).
 - **[LessonBuild](https://github.com/HILAYTRIVEDI/LessonBuild)**: human-in-the-loop agent that turns a PDF into an approved lesson plan, MCQs and a report.
 - **Studio harness**: my own Claude Code pipeline that takes a video from research and script to motion graphics and final render.
 - **[Thirty Days](https://hilaytrivedi.github.io/thirty-days/)**: unofficial 3D browser game about NVIDIA’s history, built with Claude and three.js.
-
-</details>
+- **[CreatorNexus AI](https://github.com/HILAYTRIVEDI/CreatorNexus-AI)**: research workspace that maps information as a knowledge graph.
+- **Blog-to-Shots**: blog-to-video pipeline using Remotion and Gemini.
+- **LLM indexing plugins**: WordPress plugins that expose content to LLM retrieval.
+- **Face recognition**: an earlier project from before the LLM era.
 
 <br>
 
